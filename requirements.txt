@@ -1,0 +1,4 @@
+# MediaPipe 0.10.21 supplies the legacy mp.solutions Hands and FaceMesh APIs.
+mediapipe==0.10.21
+opencv-python>=4.8,<5
+numpy<2
